@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}Scan Result - Phishing Detector{% endblock %}
+
+{% block content %}
+<a href="/" class="back-link">← Back to Scanner</a>
+
+{% if error %}
+<div class="error-message">
+    <h3>❌ Error Scanning URL</h3>
+    <p><strong>{{ error }}</strong></p>
+    {% if error_detail %}
+    <p style="margin-top: 10px; font-size: 0.9em;">{{ error_detail }}</p>
+    {% endif %}
+</div>
+{% else %}
+<div class="result-card {% if result.label == 'LEGITIMATE' %}result-legitimate{% else %}result-phishing{% endif %}">
+    <div class="result-header">
+        <div class="result-icon">
+            {% if result.label == 'LEGITIMATE' %}✅{% else %}⚠️{% endif %}
+        </div>
+        <div class="result-title">
+            <h2>
+                {% if result.label == 'LEGITIMATE' %}
+                <span class="label-legitimate">✓ LEGITIMATE SITE</span>
+                {% else %}
+                <span class="label-phishing">✗ PHISHING DETECTED</span>
+                {% endif %}
+            </h2>
+            <p class="url">{{ result.url }}</p>
+        </div>
+    </div>
+    
+    <div class="metrics">
+        <div class="metric">
+            <div class="metric-label">Phishing Score</div>
+            <div class="metric-value">{{ "%.2f"|format(result.score * 100) }}%</div>
+        </div>
+        
+        <div class="metric">
+            <div class="metric-label">Confidence</div>
+            <div class="metric-value">{{ "%.2f"|format(result.confidence * 100) }}%</div>
+        </div>
+        
+        <div class="metric">
+            <div class="metric-label">Threshold</div>
+            <div class="metric-value">{{ "%.4f"|format(result.threshold) }}</div>
+        </div>
+        
+        <div class="metric">
+            <div class="metric-label">Model Version</div>
+            <div class="metric-value" style="font-size: 1em;">{{ result.model_version[:10] }}</div>
+        </div>
+    </div>
+    
+    <div style="margin: 20px 0;">
+        <strong>Score Visualization:</strong>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ result.score * 100 }}%">
+                {{ "%.1f"|format(result.score * 100) }}%
+            </div>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.9em; color: #666;">
+            <span>← Safe</span>
+            <span>Dangerous →</span>
+        </div>
+    </div>
+    
+    {% if result.label == 'PHISHING' %}
+    <div style="background: #fee2e2; padding: 15px; border-radius: 8px; border-left: 4px solid #ef4444;">
+        <strong style="color: #b91c1c;">⚠️ Security Warning:</strong>
+        <p style="margin-top: 8px; color: #991b1b;">
+            This URL has been identified as a potential phishing site. Do NOT enter any personal 
+            information, passwords, or financial details. Close this page immediately.
+        </p>
+    </div>
+    {% else %}
+    <div style="background: #d1fae5; padding: 15px; border-radius: 8px; border-left: 4px solid #10b981;">
+        <strong style="color: #065f46;">✓ Safe URL:</strong>
+        <p style="margin-top: 8px; color: #047857;">
+            This URL appears to be legitimate. However, always verify the authenticity of websites 
+            before entering sensitive information.
+        </p>
+    </div>
+    {% endif %}
+    
+    {% if features and features|length > 0 %}
+    <div class="features">
+        <h3>🔍 Top Contributing Features</h3>
+        <p style="color: #666; margin-bottom: 15px; font-size: 0.95em;">
+            These features had the most influence on the prediction:
+        </p>
+        {% for feature in features %}
+        <div class="feature-item">
+            <span class="feature-name">{{ loop.index }}. {{ feature.feature }}</span>
+            <span class="feature-value">
+                Value: {{ feature.value }} 
+                {% if feature.contribution %}
+                ({{ "%.4f"|format(feature.contribution) }})
+                {% endif %}
+            </span>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    
+    <div style="margin-top: 25px; padding-top: 20px; border-top: 1px solid #e0e0e0;">
+        <strong>Probabilities:</strong>
+        <div style="margin-top: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div style="padding: 10px; background: #f0fdf4; border-radius: 6px;">
+                <div style="font-size: 0.9em; color: #666;">Legitimate</div>
+                <div style="font-size: 1.3em; font-weight: 600; color: #10b981;">
+                    {{ "%.2f"|format(result.probabilities.legitimate * 100) }}%
+                </div>
+            </div>
+            <div style="padding: 10px; background: #fef2f2; border-radius: 6px;">
+                <div style="font-size: 0.9em; color: #666;">Phishing</div>
+                <div style="font-size: 1.3em; font-weight: 600; color: #ef4444;">
+                    {{ "%.2f"|format(result.probabilities.phishing * 100) }}%
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.9em; color: #666;">
+            <span>Scan Time: {{ result.execution_time }}s</span>
+            <span>Calibrated: {{ result.calibrated }}</span>
+            <span>Method: {{ result.calibration_method }}</span>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<div style="text-align: center; margin-top: 30px;">
+    <a href="/">
+        <button>🔎 Scan Another URL</button>
+    </a>
+    <a href="/history-page">
+        <button style="background: #6b7280; margin-left: 10px;">📊 View History</button>
+    </a>
+</div>
+{% endblock %}

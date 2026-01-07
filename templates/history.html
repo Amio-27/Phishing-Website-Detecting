@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Scan History - Phishing Detector{% endblock %}
+
+{% block content %}
+<a href="/" class="back-link">← Back to Scanner</a>
+
+<h2>📊 Scan History</h2>
+<p style="color: #666; margin-bottom: 20px;">
+    Last {{ scans|length }} scans from the database.
+</p>
+
+{% if scans and scans|length > 0 %}
+<div style="overflow-x: auto;">
+    <table class="history-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>URL</th>
+                <th>Label</th>
+                <th>Score</th>
+                <th>Confidence</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for scan in scans %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td class="url-cell">{{ scan.url }}</td>
+                <td>
+                    {% if scan.prediction == 0 %}
+                    <span class="badge badge-legitimate">LEGITIMATE</span>
+                    {% else %}
+                    <span class="badge badge-phishing">PHISHING</span>
+                    {% endif %}
+                </td>
+                <td>{{ "%.4f"|format(scan.confidence) }}</td>
+                <td>{{ "%.2f"|format(scan.confidence * 100) }}%</td>
+                <td style="font-size: 0.85em; color: #666;">
+                    {{ scan.timestamp }}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<div style="margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+    <h3 style="margin-bottom: 15px;">📈 Statistics</h3>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+        <div style="padding: 15px; background: white; border-radius: 8px;">
+            <div style="font-size: 0.9em; color: #666;">Total Scans</div>
+            <div style="font-size: 2em; font-weight: 700; color: #667eea;">{{ scans|length }}</div>
+        </div>
+        <div style="padding: 15px; background: white; border-radius: 8px;">
+            <div style="font-size: 0.9em; color: #666;">Legitimate Sites</div>
+            <div style="font-size: 2em; font-weight: 700; color: #10b981;">
+                {{ scans|selectattr("prediction", "equalto", 0)|list|length }}
+            </div>
+        </div>
+        <div style="padding: 15px; background: white; border-radius: 8px;">
+            <div style="font-size: 0.9em; color: #666;">Phishing Sites</div>
+            <div style="font-size: 2em; font-weight: 700; color: #ef4444;">
+                {{ scans|selectattr("prediction", "equalto", 1)|list|length }}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% else %}
+<div style="text-align: center; padding: 60px 20px; background: #f8f9fa; border-radius: 10px;">
+    <div style="font-size: 4em; margin-bottom: 20px;">📭</div>
+    <h3 style="color: #666;">No Scans Yet</h3>
+    <p style="color: #999; margin-top: 10px;">Start scanning URLs to see history here.</p>
+    <a href="/">
+        <button style="margin-top: 20px;">🔎 Scan First URL</button>
+    </a>
+</div>
+{% endif %}
+{% endblock %}

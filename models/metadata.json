@@ -1,0 +1,277 @@
+{
+  "test_metrics": {
+    "accuracy": 0.9950980392156863,
+    "precision": 0.9952830188679245,
+    "recall": 0.9952830188679245,
+    "f1_score": 0.9952830188679245,
+    "roc_auc": 0.9998796688486716,
+    "tn": 195,
+    "fp": 1,
+    "fn": 1,
+    "tp": 211
+  },
+  "holdout_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "tn": 100,
+    "fp": 0,
+    "fn": 0,
+    "tp": 110
+  },
+  "cv_f1_mean": 0.9976400769230315,
+  "cv_f1_std": 0.0011800128779903168,
+  "calibration": {
+    "method": "isotonic",
+    "brier_score_uncalibrated": 0.007333519528856279,
+    "brier_score_calibrated": 0.001317761525828041,
+    "improvement": 0.006015758003028239,
+    "calibration_curve_uncalibrated": {
+      "fraction_positives": [
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        0.8333333333333334,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_predicted": [
+        0.010419004391704964,
+        0.1244952825888465,
+        0.2140518006601451,
+        0.5533359148873429,
+        0.674691805014166,
+        0.705264211212403,
+        0.8686399756639802,
+        0.9871361650046587
+      ]
+    },
+    "calibration_curve_calibrated": {
+      "fraction_positives": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "mean_predicted": [
+        0.0004428198595312503,
+        0.2833333333333334,
+        0.7875000000000001,
+        1.0
+      ]
+    },
+    "validation_size": 326,
+    "selected_method": "isotonic"
+  },
+  "threshold": {
+    "strategy": "max_f1",
+    "threshold": 0.6711039572448341,
+    "precision": 0.9904761904761905,
+    "recall": 0.9811320754716981,
+    "f1": 0.985781990521327,
+    "num_samples": 408
+  },
+  "feature_importance": {
+    "features": [
+      {
+        "feature": "domain_is_known_tld",
+        "importance_mean": 0.1263549821439033,
+        "importance_std": 0.030666698926868338,
+        "rank": 1
+      },
+      {
+        "feature": "num_digits",
+        "importance_mean": 0.01143249209719387,
+        "importance_std": 0.00366641532183586,
+        "rank": 2
+      },
+      {
+        "feature": "num_hyphens",
+        "importance_mean": 0.003558407544669129,
+        "importance_std": 0.00629417805845029,
+        "rank": 3
+      },
+      {
+        "feature": "is_https",
+        "importance_mean": 0.0018643024999772662,
+        "importance_std": 0.005127811515692863,
+        "rank": 4
+      },
+      {
+        "feature": "num_suspicious_words",
+        "importance_mean": 0.001809879618098753,
+        "importance_std": 0.002216640780102616,
+        "rank": 5
+      },
+      {
+        "feature": "num_underscores",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 6
+      },
+      {
+        "feature": "query_length",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 7
+      },
+      {
+        "feature": "num_params",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 8
+      },
+      {
+        "feature": "num_slashes",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 9
+      },
+      {
+        "feature": "num_dots",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 10
+      },
+      {
+        "feature": "path_length",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 11
+      },
+      {
+        "feature": "has_www",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 12
+      },
+      {
+        "feature": "domain_has_suffix",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 13
+      },
+      {
+        "feature": "has_ip",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 14
+      },
+      {
+        "feature": "has_double_slash_redirect",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 15
+      },
+      {
+        "feature": "num_subdomains",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 16
+      },
+      {
+        "feature": "has_port",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 17
+      },
+      {
+        "feature": "subdomain_length",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 18
+      },
+      {
+        "feature": "has_at_symbol",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 19
+      },
+      {
+        "feature": "is_shortened",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 20
+      },
+      {
+        "feature": "suspicious_tld",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 21
+      },
+      {
+        "feature": "hostname_length",
+        "importance_mean": 0.0,
+        "importance_std": 0.0,
+        "rank": 22
+      },
+      {
+        "feature": "url_length",
+        "importance_mean": -0.0009132420091324311,
+        "importance_std": 0.0018264840182648625,
+        "rank": 23
+      },
+      {
+        "feature": "has_dash_in_domain",
+        "importance_mean": -0.0009256577427407819,
+        "importance_std": 0.002728712455258269,
+        "rank": 24
+      },
+      {
+        "feature": "special_char_ratio",
+        "importance_mean": -0.0018264840182648622,
+        "importance_std": 0.0022369769340485914,
+        "rank": 25
+      },
+      {
+        "feature": "domain_length",
+        "importance_mean": -0.0027397260273972933,
+        "importance_std": 0.0022369769340485914,
+        "rank": 26
+      },
+      {
+        "feature": "url_entropy",
+        "importance_mean": -0.0027397260273972933,
+        "importance_std": 0.0022369769340485914,
+        "rank": 27
+      }
+    ],
+    "n_features": 27,
+    "top_feature": "domain_is_known_tld",
+    "top_importance": 0.1263549821439033
+  },
+  "model_type": "RandomForestClassifier",
+  "n_features": 27,
+  "include_host": true,
+  "include_html": false,
+  "training_date": "2026-01-04T15:57:37.430245",
+  "model_params": {
+    "cv": 2,
+    "ensemble": "auto",
+    "estimator__bootstrap": true,
+    "estimator__ccp_alpha": 0.0,
+    "estimator__class_weight": "balanced",
+    "estimator__criterion": "gini",
+    "estimator__max_depth": 20,
+    "estimator__max_features": "sqrt",
+    "estimator__max_leaf_nodes": null,
+    "estimator__max_samples": null,
+    "estimator__min_impurity_decrease": 0.0,
+    "estimator__min_samples_leaf": 2,
+    "estimator__min_samples_split": 5,
+    "estimator__min_weight_fraction_leaf": 0.0,
+    "estimator__monotonic_cst": null,
+    "estimator__n_estimators": 100,
+    "estimator__n_jobs": -1,
+    "estimator__oob_score": false,
+    "estimator__random_state": 42,
+    "estimator__verbose": 0,
+    "estimator__warm_start": false,
+    "method": "isotonic",
+    "n_jobs": null
+  }
+}

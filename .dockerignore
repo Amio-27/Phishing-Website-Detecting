@@ -1,0 +1,25 @@
+# Docker deployment instructions
+
+# Do not include in Docker image
+.git
+.github
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+*.log
+.vscode
+.idea
+*.md
+tests/
+.coverage
+htmlcov/
+.DS_Store

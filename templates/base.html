@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}PhishGuard - Advanced URL Security Scanner{% endblock %}</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Modern Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <span class="brand-icon">🛡️</span>
+                <span class="brand-text">PhishGuard</span>
+            </a>
+            <div class="nav-menu">
+                <a href="/" class="nav-item">🏠 Home</a>
+                <a href="/history-page" class="nav-item">📊 Scan History</a>
+                <a href="/about" class="nav-item">ℹ️ About Us</a>
+                <a href="/docs" class="nav-item" target="_blank">📚 API Docs</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-title">🛡️ PhishGuard - Advanced Phishing Detection System</p>
+            <p class="footer-text">Protecting users with AI-powered threat detection | 99.5%+ Accuracy</p>
+            <p class="footer-copyright">© 2026 PhishGuard. Powered by Machine Learning & Advanced Analytics</p>
+        </div>
+    </footer>
+</body>
+</html>

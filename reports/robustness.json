@@ -1,0 +1,369 @@
+{
+  "experiment": "robustness_evaluation",
+  "timestamp": "2026-01-04 15:59:51",
+  "config": {
+    "seed": 42,
+    "n_estimators": 80,
+    "sample_size": 50,
+    "include_html": false
+  },
+  "summary": {
+    "num_urls_tested": 50,
+    "mean_stability": 0.96,
+    "median_stability": 1.0,
+    "fully_stable_percent": 90.0
+  },
+  "per_url_results": [
+    {
+      "url": "http://wellsfargo-login.pw/login",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://visa-login.info/confirm",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.paypal.com/faq",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://36.120.207.101/recovery",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://up51.club/suspended?id=1009464d",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://linkedin-account.tk/account?session=4bc909e8",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://amazon.com@microsoft.xyz/login",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://faceb00k-verify.ga/verify?email=825c95af",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://zoomonline.gq/billing",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 0.6666666666666666
+    },
+    {
+      "url": "http://slackonline.ga/suspended",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 0.6666666666666666
+    },
+    {
+      "url": "https://www.target.com",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://google.com@adobe.cf/login",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.airbnb.com",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://25.179.238.252/payment",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://dhl1.tk/renew",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 0.6666666666666666
+    },
+    {
+      "url": "https://www.canada.ca/explore",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://canada.ca/products",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.canon.com/help",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://java.com/pricing",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://account-suspended-reactivate.ml",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://70.135.223.238/payment",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://alibaba-support.ml/authenticate",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.taobao.com/contact",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://canada.ca/faq",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.canon.com/",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://update-usps.top/secure?session=e7ae0dee",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://canada.ca/search",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://signin-ch@se.tk/activate?session=ced5f826",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://verify-github.cf/billing?session=b879782f",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://google.com/login",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://signin-zoom.space/authenticate/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://amazon.com@google.cf/login",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://verify-banking.tk/payment",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://google1.ml?account=cb33cc48",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "https://canon.com",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://58.38.7.122/update/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://myups.space/recovery",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 0.3333333333333333
+    },
+    {
+      "url": "http://americanexpressssecurity.cc/billing/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 0.6666666666666666
+    },
+    {
+      "url": "http://13.222.8.110/signin",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://medium.com/login",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://java.com/profile",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://dell.com",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://well-sfargo-verify.xyz/account?token=2692b935",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://usps-verify.pw/verify",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://lg.com/products",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "http://java.com/contact",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://bbc.com",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "https://www.duolingo.com/about",
+      "true_label": 0,
+      "predicted_label": 0,
+      "num_variants": 3,
+      "stability": 1.0
+    },
+    {
+      "url": "https://wellsfargo-verify.pw",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 2,
+      "stability": 1.0
+    },
+    {
+      "url": "http://identity-verification-required.ga/verify",
+      "true_label": 1,
+      "predicted_label": 1,
+      "num_variants": 3,
+      "stability": 1.0
+    }
+  ],
+  "runtime_seconds": 1.7627925872802734
+}

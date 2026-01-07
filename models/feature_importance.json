@@ -1,0 +1,169 @@
+{
+  "features": [
+    {
+      "feature": "domain_is_known_tld",
+      "importance_mean": 0.1263549821439033,
+      "importance_std": 0.030666698926868338,
+      "rank": 1
+    },
+    {
+      "feature": "num_digits",
+      "importance_mean": 0.01143249209719387,
+      "importance_std": 0.00366641532183586,
+      "rank": 2
+    },
+    {
+      "feature": "num_hyphens",
+      "importance_mean": 0.003558407544669129,
+      "importance_std": 0.00629417805845029,
+      "rank": 3
+    },
+    {
+      "feature": "is_https",
+      "importance_mean": 0.0018643024999772662,
+      "importance_std": 0.005127811515692863,
+      "rank": 4
+    },
+    {
+      "feature": "num_suspicious_words",
+      "importance_mean": 0.001809879618098753,
+      "importance_std": 0.002216640780102616,
+      "rank": 5
+    },
+    {
+      "feature": "num_underscores",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 6
+    },
+    {
+      "feature": "query_length",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 7
+    },
+    {
+      "feature": "num_params",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 8
+    },
+    {
+      "feature": "num_slashes",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 9
+    },
+    {
+      "feature": "num_dots",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 10
+    },
+    {
+      "feature": "path_length",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 11
+    },
+    {
+      "feature": "has_www",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 12
+    },
+    {
+      "feature": "domain_has_suffix",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 13
+    },
+    {
+      "feature": "has_ip",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 14
+    },
+    {
+      "feature": "has_double_slash_redirect",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 15
+    },
+    {
+      "feature": "num_subdomains",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 16
+    },
+    {
+      "feature": "has_port",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 17
+    },
+    {
+      "feature": "subdomain_length",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 18
+    },
+    {
+      "feature": "has_at_symbol",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 19
+    },
+    {
+      "feature": "is_shortened",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 20
+    },
+    {
+      "feature": "suspicious_tld",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 21
+    },
+    {
+      "feature": "hostname_length",
+      "importance_mean": 0.0,
+      "importance_std": 0.0,
+      "rank": 22
+    },
+    {
+      "feature": "url_length",
+      "importance_mean": -0.0009132420091324311,
+      "importance_std": 0.0018264840182648625,
+      "rank": 23
+    },
+    {
+      "feature": "has_dash_in_domain",
+      "importance_mean": -0.0009256577427407819,
+      "importance_std": 0.002728712455258269,
+      "rank": 24
+    },
+    {
+      "feature": "special_char_ratio",
+      "importance_mean": -0.0018264840182648622,
+      "importance_std": 0.0022369769340485914,
+      "rank": 25
+    },
+    {
+      "feature": "domain_length",
+      "importance_mean": -0.0027397260273972933,
+      "importance_std": 0.0022369769340485914,
+      "rank": 26
+    },
+    {
+      "feature": "url_entropy",
+      "importance_mean": -0.0027397260273972933,
+      "importance_std": 0.0022369769340485914,
+      "rank": 27
+    }
+  ],
+  "n_features": 27,
+  "top_feature": "domain_is_known_tld",
+  "top_importance": 0.1263549821439033
+}

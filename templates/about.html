@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block title %}About PhishGuard - Advanced Phishing Protection{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="about-hero">
+    <h1 class="about-title">🛡️ About PhishGuard</h1>
+    <p class="about-tagline">AI-Powered Security | Industry-Leading Phishing Detection</p>
+</div>
+
+<!-- What is This Section -->
+<div class="glass-card feature-card">
+    <div class="card-header">
+        <span class="card-icon">🎯</span>
+        <h2 class="card-title">What is PhishGuard?</h2>
+    </div>
+    <p class="card-description">
+        PhishGuard is an enterprise-grade AI security platform that analyzes URLs in real-time to detect phishing websites. 
+        Using advanced machine learning algorithms, we identify malicious patterns with <strong>99.5% accuracy</strong> to protect users from online threats.
+    </p>
+</div>
+
+<!-- How It Works Section -->
+<div class="glass-card feature-card">
+    <div class="card-header">
+        <span class="card-icon">🤖</span>
+        <h2 class="card-title">How It Works</h2>
+    </div>
+    <div class="process-steps">
+        <div class="step-item">
+            <div class="step-number">1</div>
+            <div class="step-content">
+                <h3 class="step-title">Feature Extraction</h3>
+                <p>Extracts 27+ advanced features from each URL:</p>
+                <div class="feature-tags">
+                    <span class="tag">URL Structure</span>
+                    <span class="tag">Domain Properties</span>
+                    <span class="tag">Suspicious Patterns</span>
+                    <span class="tag">Path Analysis</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="step-item">
+            <div class="step-number">2</div>
+            <div class="step-content">
+                <h3 class="step-title">ML Prediction</h3>
+                <p>Random Forest classifier with 100 trees analyzes extracted features</p>
+            </div>
+        </div>
+        
+        <div class="step-item">
+            <div class="step-number">3</div>
+            <div class="step-content">
+                <h3 class="step-title">Probability Calibration</h3>
+                <p>Isotonic regression ensures highly accurate confidence scores</p>
+            </div>
+        </div>
+        
+        <div class="step-item">
+            <div class="step-number">4</div>
+            <div class="step-content">
+                <h3 class="step-title">Instant Results</h3>
+                <p>Receive clear verdict with detailed explanations in milliseconds</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Performance Metrics -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-value">99.5%</div>
+        <div class="stat-label">Test Accuracy</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">✅</div>
+        <div class="stat-value">100%</div>
+        <div class="stat-label">Holdout Accuracy</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-value">27+</div>
+        <div class="stat-label">Engineered Features</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">🌲</div>
+        <div class="stat-value">100</div>
+        <div class="stat-label">Decision Trees</div>
+    </div>
+</div>
+
+<!-- Security Features -->
+<div class="glass-card feature-card">
+    <div class="card-header">
+        <span class="card-icon">🔒</span>
+        <h2 class="card-title">Enterprise Security</h2>
+    </div>
+    <div class="security-grid">
+        <div class="security-item">
+            <span class="security-icon">🛡️</span>
+            <div>
+                <h4>SSRF Protection</h4>
+                <p>Blocks malicious internal network requests</p>
+            </div>
+        </div>
+        <div class="security-item">
+            <span class="security-icon">🔍</span>
+            <div>
+                <h4>DNS Validation</h4>
+                <p>Verifies domain authenticity</p>
+            </div>
+        </div>
+        <div class="security-item">
+            <span class="security-icon">⏱️</span>
+            <div>
+                <h4>Request Timeouts</h4>
+                <p>5-second safety limits</p>
+            </div>
+        </div>
+        <div class="security-item">
+            <span class="security-icon">📦</span>
+            <div>
+                <h4>Content Limits</h4>
+                <p>Max 1MB download protection</p>
+            </div>
+        </div>
+        <div class="security-item">
+            <span class="security-icon">🚫</span>
+            <div>
+                <h4>Safe Parsing</h4>
+                <p>No JavaScript execution</p>
+            </div>
+        </div>
+        <div class="security-item">
+            <span class="security-icon">⚡</span>
+            <div>
+                <h4>Rate Limiting</h4>
+                <p>Abuse prevention system</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Performance Optimizations -->
+<div class="glass-card feature-card">
+    <div class="card-header">
+        <span class="card-icon">⚡</span>
+        <h2 class="card-title">Performance Optimizations</h2>
+    </div>
+    <div class="optimization-grid">
+        <div class="optimization-item">
+            <span class="opt-icon">💾</span>
+            <h4>Smart Caching</h4>
+            <p>DNS, SSL, HTTP lookups cached for 1 hour</p>
+        </div>
+        <div class="optimization-item">
+            <span class="opt-icon">🚀</span>
+            <h4>Parallel Processing</h4>
+            <p>ThreadPoolExecutor for batch predictions</p>
+        </div>
+        <div class="optimization-item">
+            <span class="opt-icon">📦</span>
+            <h4>Fast Database</h4>
+            <p>SQLite for instant history retrieval</p>
+        </div>
+        <div class="optimization-item">
+            <span class="opt-icon">🐳</span>
+            <h4>Docker Ready</h4>
+            <p>Containerized deployment</p>
+        </div>
+    </div>
+</div>
+
+<!-- Technology Stack -->
+<div class="glass-card feature-card">
+    <div class="card-header">
+        <span class="card-icon">🛠️</span>
+        <h2 class="card-title">Technology Stack</h2>
+    </div>
+    <div class="tech-grid">
+        <div class="tech-item">
+            <div class="tech-category">Backend</div>
+            <div class="tech-name">FastAPI</div>
+        </div>
+        <div class="tech-item">
+            <div class="tech-category">Machine Learning</div>
+            <div class="tech-name">Scikit-learn</div>
+        </div>
+        <div class="tech-item">
+            <div class="tech-category">Database</div>
+            <div class="tech-name">SQLite</div>
+        </div>
+        <div class="tech-item">
+            <div class="tech-category">Deployment</div>
+            <div class="tech-name">Docker</div>
+        </div>
+        <div class="tech-item">
+            <div class="tech-category">Testing</div>
+            <div class="tech-name">Pytest (119+ tests)</div>
+        </div>
+        <div class="tech-item">
+            <div class="tech-category">API</div>
+            <div class="tech-name">RESTful + Swagger</div>
+        </div>
+    </div>
+</div>
+
+<!-- Call to Action -->
+<div class="cta-section">
+    <div class="cta-content">
+        <h2 class="cta-title">🚀 Ready to Protect Yourself?</h2>
+        <p class="cta-subtitle">Start scanning URLs now and stay safe from phishing attacks</p>
+        <a href="/" class="cta-button">
+            🔎 Start Scanning
+        </a>
+    </div>
+</div>
+{% endblock %}

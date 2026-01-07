@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block title %}PhishGuard - Protect Yourself from Phishing Attacks{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="hero-icon">🛡️</div>
+    <h1 class="hero-title">Protect Yourself from Phishing</h1>
+    <p class="hero-subtitle">Instantly verify if a URL is safe or malicious with AI-powered detection</p>
+</div>
+
+<div class="glass-card">
+    
+    <div class="scan-form">
+        <form method="POST" action="/scan">
+            <div class="form-group">
+                <label for="url">🔍 Scan URL for Phishing</label>
+                <input 
+                    type="text" 
+                    id="url" 
+                    name="url" 
+                    placeholder="https://example.com" 
+                    required
+                >
+                <small style="color: #718096; display: block; margin-top: 8px; font-size: 0.9rem;">
+                    Enter any suspicious URL to instantly check if it's safe or malicious
+                </small>
+            </div>
+            
+            <button type="submit">🔎 Scan URL Now</button>
+        </form>
+    </div>
+
+    <div class="nav-links">
+        <a href="/history-page" class="nav-link">📊 History</a>
+        <a href="/about" class="nav-link">ℹ️ About</a>
+        <a href="/docs" class="nav-link">📚 API Docs</a>
+    </div>
+</div>
+
+<div class="glass-card" style="margin-top: 30px;">
+    <h2 style="text-align: center; margin-bottom: 30px; color: #1a202c; font-size: 1.8rem;">✨ Powerful Features</h2>
+    
+    <div class="features-list">
+        <div class="feature-item">
+            <span class="feature-name">🤖 AI-Powered Detection</span>
+            <p style="margin-top: 8px; color: #718096;">Advanced Random Forest machine learning algorithm with 100 decision trees for maximum accuracy</p>
+        </div>
+        
+        <div class="feature-item">
+            <span class="feature-name">🎯 High Accuracy</span>
+            <p style="margin-top: 8px; color: #718096;">99.5%+ test accuracy with 100% holdout set performance - Industry-leading precision</p>
+        </div>
+        
+        <div class="feature-item">
+            <span class="feature-name">⚡ Real-time Analysis</span>
+            <p style="margin-top: 8px; color: #718096;">Lightning-fast results in milliseconds with intelligent caching for optimal performance</p>
+        </div>
+        
+        <div class="feature-item">
+            <span class="feature-name">🔒 SSRF Protection</span>
+            <p style="margin-top: 8px; color: #718096;">Built-in security blocks private IPs, localhost, and suspicious domains automatically</p>
+        </div>
+        
+        <div class="feature-item">
+            <span class="feature-name">🧠 Explainable AI</span>
+            <p style="margin-top: 8px; color: #718096;">Transparent decision-making shows exactly which features flagged the URL as suspicious</p>
+        </div>
+        
+        <div class="feature-item">
+            <span class="feature-name">💾 Prediction History</span>
+            <p style="margin-top: 8px; color: #718096;">Complete audit trail - All scans automatically saved with timestamps for future analysis</p>
+        </div>
+    </div>
+</div>
+
+<div class="glass-card" style="margin-top: 30px;">
+    <h2 style="text-align: center; margin-bottom: 30px; color: #1a202c; font-size: 1.8rem;">⚠️ Warning Signs of Phishing</h2>
+    
+    <div class="features-list">
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 Suspicious Domain Extensions</span>
+            <p style="margin-top: 8px; color: #718096;">Free TLDs like .tk, .ml, .ga, .cf, .gq are commonly used by scammers</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 IP Address URLs</span>
+            <p style="margin-top: 8px; color: #718096;">Legitimate sites rarely use IP addresses (e.g., http://192.168.1.1) in their URLs</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 Typosquatting Attempts</span>
+            <p style="margin-top: 8px; color: #718096;">Misspelled popular domains like googl3.com, paypa1.com, facebok.com</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 Suspicious Keywords</span>
+            <p style="margin-top: 8px; color: #718096;">Words like "verify", "secure", "update", "login", "confirm" in unusual contexts</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 Missing HTTPS</span>
+            <p style="margin-top: 8px; color: #718096;">Login pages without HTTPS encryption are major red flags</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 Extremely Long URLs</span>
+            <p style="margin-top: 8px; color: #718096;">Unusually lengthy URLs often hide malicious intent or tracking parameters</p>
+        </div>
+        
+        <div class="feature-item" style="border-left-color: #ef4444;">
+            <span class="feature-name">🔴 @ Symbol in URL</span>
+            <p style="margin-top: 8px; color: #718096;">The @ symbol can be used for fake redirects to hide the real destination</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,432 @@
+{
+  "timestamp": "2026-01-02T12:45:23.636242",
+  "data_path": "data/dataset.csv",
+  "random_state": 42,
+  "splits": {
+    "train_size": 70,
+    "test_size": 20,
+    "holdout_size": 10,
+    "train_label_dist": {
+      "1": 42,
+      "0": 28
+    },
+    "test_label_dist": {
+      "1": 12,
+      "0": 8
+    },
+    "holdout_label_dist": {
+      "1": 6,
+      "0": 4
+    }
+  },
+  "ablation": {
+    "full_features": {
+      "config": {
+        "name": "full_features",
+        "exclude_tld": false,
+        "exclude_scheme": false,
+        "description": "All features enabled"
+      },
+      "num_features": 27,
+      "feature_names": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "num_dots",
+        "num_hyphens",
+        "num_underscores",
+        "num_slashes",
+        "num_digits",
+        "num_params",
+        "has_ip",
+        "has_at_symbol",
+        "has_double_slash_redirect",
+        "has_dash_in_domain",
+        "is_https",
+        "has_port",
+        "num_subdomains",
+        "subdomain_length",
+        "num_suspicious_words",
+        "url_entropy",
+        "special_char_ratio",
+        "suspicious_tld",
+        "domain_has_suffix",
+        "domain_is_known_tld",
+        "hostname_length",
+        "has_www",
+        "is_shortened"
+      ],
+      "test_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "tn": 8,
+        "fp": 0,
+        "fn": 0,
+        "tp": 12,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 8.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+          }
+        }
+      },
+      "holdout_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          }
+        }
+      }
+    },
+    "no_tld": {
+      "config": {
+        "name": "no_tld",
+        "exclude_tld": true,
+        "exclude_scheme": false,
+        "description": "TLD features disabled"
+      },
+      "num_features": 24,
+      "feature_names": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "num_dots",
+        "num_hyphens",
+        "num_underscores",
+        "num_slashes",
+        "num_digits",
+        "num_params",
+        "has_ip",
+        "has_at_symbol",
+        "has_double_slash_redirect",
+        "has_dash_in_domain",
+        "is_https",
+        "has_port",
+        "num_subdomains",
+        "subdomain_length",
+        "num_suspicious_words",
+        "url_entropy",
+        "special_char_ratio",
+        "hostname_length",
+        "has_www",
+        "is_shortened"
+      ],
+      "test_metrics": {
+        "accuracy": 0.9,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1_score": 0.9230769230769231,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "tn": 6,
+        "fp": 2,
+        "fn": 0,
+        "tp": 12,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+          },
+          "1": {
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1-score": 0.9230769230769231,
+            "support": 12.0
+          },
+          "accuracy": 0.9,
+          "macro avg": {
+            "precision": 0.9285714285714286,
+            "recall": 0.875,
+            "f1-score": 0.8901098901098901,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.9142857142857143,
+            "recall": 0.9,
+            "f1-score": 0.8967032967032967,
+            "support": 20.0
+          }
+        }
+      },
+      "holdout_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          }
+        }
+      }
+    },
+    "no_tld_no_scheme": {
+      "config": {
+        "name": "no_tld_no_scheme",
+        "exclude_tld": true,
+        "exclude_scheme": true,
+        "description": "TLD and HTTPS features disabled"
+      },
+      "num_features": 22,
+      "feature_names": [
+        "url_length",
+        "domain_length",
+        "path_length",
+        "query_length",
+        "num_dots",
+        "num_hyphens",
+        "num_underscores",
+        "num_slashes",
+        "num_digits",
+        "num_params",
+        "has_ip",
+        "has_at_symbol",
+        "has_double_slash_redirect",
+        "has_dash_in_domain",
+        "num_subdomains",
+        "subdomain_length",
+        "num_suspicious_words",
+        "url_entropy",
+        "special_char_ratio",
+        "hostname_length",
+        "has_www",
+        "is_shortened"
+      ],
+      "test_metrics": {
+        "accuracy": 0.9,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1_score": 0.9230769230769231,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "tn": 6,
+        "fp": 2,
+        "fn": 0,
+        "tp": 12,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+          },
+          "1": {
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1-score": 0.9230769230769231,
+            "support": 12.0
+          },
+          "accuracy": 0.9,
+          "macro avg": {
+            "precision": 0.9285714285714286,
+            "recall": 0.875,
+            "f1-score": 0.8901098901098901,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.9142857142857143,
+            "recall": 0.9,
+            "f1-score": 0.8967032967032967,
+            "support": 20.0
+          }
+        }
+      },
+      "holdout_metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "confusion_matrix": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "tn": 4,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6,
+        "classification_report": {
+          "0": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 10.0
+          }
+        }
+      }
+    }
+  },
+  "stability": {
+    "status": "skipped",
+    "reason": "No pre-trained model available"
+  },
+  "best_config": {
+    "config_name": "full_features",
+    "holdout_f1": 1.0,
+    "config_details": {
+      "name": "full_features",
+      "exclude_tld": false,
+      "exclude_scheme": false,
+      "description": "All features enabled"
+    }
+  }
+}

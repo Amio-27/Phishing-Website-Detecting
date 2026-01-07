@@ -1,0 +1,77 @@
+{
+  "experiment": "feature_ablation",
+  "timestamp": "2026-01-04 15:59:54",
+  "config": {
+    "seed": 42,
+    "n_estimators": 80,
+    "include_html": false
+  },
+  "feature_types": {
+    "tld": [
+      "domain_has_suffix",
+      "domain_is_known_tld",
+      "suspicious_tld"
+    ],
+    "scheme": [
+      "has_port",
+      "is_https"
+    ]
+  },
+  "results": [
+    {
+      "configuration": "Full features",
+      "num_features": 27,
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+      },
+      "confusion": {
+        "tp": 216,
+        "tn": 168,
+        "fp": 0,
+        "fn": 0
+      },
+      "runtime_seconds": 0.2002277374267578
+    },
+    {
+      "configuration": "Exclude TLD features",
+      "num_features": 24,
+      "metrics": {
+        "accuracy": 0.9739583333333334,
+        "precision": 0.9904761904761905,
+        "recall": 0.9629629629629629,
+        "f1": 0.9765258215962441,
+        "roc_auc": 0.9955494929453262
+      },
+      "confusion": {
+        "tp": 208,
+        "tn": 166,
+        "fp": 2,
+        "fn": 8
+      },
+      "runtime_seconds": 0.19846510887145996
+    },
+    {
+      "configuration": "Exclude scheme features",
+      "num_features": 25,
+      "metrics": {
+        "accuracy": 0.9973958333333334,
+        "precision": 0.9953917050691244,
+        "recall": 1.0,
+        "f1": 0.9976905311778291,
+        "roc_auc": 0.999834656084656
+      },
+      "confusion": {
+        "tp": 216,
+        "tn": 167,
+        "fp": 1,
+        "fn": 0
+      },
+      "runtime_seconds": 0.1994316577911377
+    }
+  ],
+  "runtime_seconds": 1.0251035690307617
+}
